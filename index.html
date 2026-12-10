@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إصابة الأعصاب الطرفية: تصنيف Seddon وSunderland</title>
+<meta name="description" content="فيديو قصير، 70 ثانية، يشرح الدرجات الخمس لإصابة الأعصاب الطرفية واحدة واحدة، مع ملخص لما تضرر وفرصة الشفا في كل درجة.">
+<meta name="theme-color" content="#fbeacc">
+<meta property="og:title" content="إصابة الأعصاب الطرفية: تصنيف Seddon وSunderland">
+<meta property="og:description" content="فيديو قصير، 70 ثانية، يشرح الدرجات الخمس لإصابة الأعصاب الطرفية واحدة واحدة.">
+<meta property="og:type" content="video.other">
+<meta property="og:image" content="poster.jpg">
+<link rel="preload" href="naskh-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<style>
+@font-face {
+  font-family: 'Naskh Arabic';
+  src: url('naskh-arabic.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --nl-ink: #2a2119;
+  --nl-ink-2: #7a6450;
+  --nl-card: #fff9ee;
+  --nl-sand: #f2e1c3;
+  --nl-ground: #fbeacc;
+  --nl-yellow: #cf8a0c;
+  --nl-salmon: #e5684f;
+  --nl-red: #b8303a;
+  --nl-maroon: #8b1a22;
+  --nl-teal: #17897b;
+  --nl-ar: 'Naskh Arabic', 'Geeza Pro', 'Times New Roman', serif;
+  --nl-latin: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--nl-ground);
+  color: var(--nl-ink);
+  font-family: var(--nl-ar);
+}
+
+.nl-page {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 26px 22px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.nl-hero { display: flex; flex-direction: column; gap: 16px; }
+
+.nl-strip {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(42, 33, 25, 0.16);
+  font-family: var(--nl-latin);
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--nl-ink-2);
+}
+
+.nl-title {
+  margin: 0;
+  font-family: var(--nl-ar);
+  font-weight: 700;
+  font-size: clamp(29px, 8.4vw, 44px);
+  line-height: 1.46;
+  color: var(--nl-ink);
+  text-wrap: balance;
+}
+
+.nl-title-topic { display: block; }
+
+.nl-title-grade { display: block; font-size: 0.86em; line-height: 1.5; margin-top: 0.06em; }
+
+.nl-nb { white-space: nowrap; }
+
+.nl-sub {
+  margin: 0;
+  font-family: var(--nl-ar);
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--nl-ink-2);
+}
+
+.nl-player {
+  position: relative;
+  margin: 2px 0 0;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #201914;
+  aspect-ratio: 16 / 9;
+  box-shadow: 0 18px 36px -20px rgba(74, 44, 20, 0.6), 0 0 0 1px rgba(42, 33, 25, 0.1);
+}
+
+.nl-video { display: block; width: 100%; height: 100%; object-fit: contain; background: #201914; }
+
+.nl-play {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nl-play[hidden] { display: none; }
+
+.nl-play-circle {
+  width: clamp(66px, 7vw, 86px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--nl-red);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 28px rgba(90, 30, 20, 0.4), 0 0 0 8px rgba(251, 234, 204, 0.55);
+  transition: background 0.18s ease, transform 0.18s ease;
+}
+
+.nl-play-tri {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 12px 0 12px 19px;
+  border-color: transparent transparent transparent #fdf6e8;
+  margin-left: 5px;
+}
+
+.nl-duration {
+  position: absolute;
+  inset-block-end: 10px;
+  inset-inline-start: 10px;
+  padding: 1px 9px 2px;
+  border-radius: 999px;
+  background: rgba(32, 25, 20, 0.62);
+  font-family: var(--nl-ar);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: #fdf6e8;
+}
+
+.nl-duration[hidden] { display: none; }
+
+.nl-play:hover .nl-play-circle { background: #a1252e; transform: scale(1.04); }
+.nl-play:focus-visible { outline: 3px solid var(--nl-red); outline-offset: -7px; }
+
+.nl-fallback {
+  margin: -4px 0 0;
+  font-family: var(--nl-ar);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--nl-ink-2);
+}
+
+.nl-link { color: var(--nl-ink); text-decoration-color: var(--nl-salmon); text-underline-offset: 3px; }
+
+.nl-grades { display: flex; flex-direction: column; gap: 8px; }
+
+.nl-h2 {
+  margin: 0;
+  font-family: var(--nl-ar);
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.5;
+  color: var(--nl-ink);
+}
+
+.nl-note { margin: 0; font-family: var(--nl-ar); font-size: 15px; line-height: 1.8; color: var(--nl-ink-2); }
+
+.nl-ramp {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 6px;
+  font-family: var(--nl-ar);
+  font-size: 12px;
+  color: var(--nl-ink-2);
+}
+
+.nl-ramp i {
+  flex: 1;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(to left, var(--nl-teal), var(--nl-yellow) 30%, var(--nl-salmon) 60%, var(--nl-red) 82%, var(--nl-maroon));
+}
+
+.nl-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+
+.nl-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: var(--nl-card);
+  border-radius: 18px;
+  border: 1px solid rgba(42, 33, 25, 0.08);
+  border-top: 3px solid var(--nl-tone);
+  padding: 14px 16px 16px;
+}
+
+.nl-card[data-tone='one'] { --nl-tone: var(--nl-teal); }
+.nl-card[data-tone='two'] { --nl-tone: var(--nl-yellow); }
+.nl-card[data-tone='three'] { --nl-tone: var(--nl-salmon); }
+.nl-card[data-tone='four'] { --nl-tone: var(--nl-red); }
+.nl-card[data-tone='five'] { --nl-tone: var(--nl-maroon); }
+
+.nl-card-head { display: flex; flex-direction: column; gap: 3px; }
+
+.nl-grade { font-family: var(--nl-ar); font-size: 13px; line-height: 1.5; color: var(--nl-ink-2); }
+
+.nl-name-latin {
+  font-family: var(--nl-latin);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.25;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--nl-tone);
+}
+
+.nl-rows { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+
+.nl-row { display: grid; grid-template-columns: 58px 1fr; gap: 10px; align-items: start; }
+
+.nl-row dt { font-family: var(--nl-ar); font-size: 13px; line-height: 1.9; color: var(--nl-ink-2); }
+
+.nl-row dd { margin: 0; font-family: var(--nl-ar); font-size: 16px; line-height: 1.8; color: var(--nl-ink); }
+
+.nl-close {
+  background: var(--nl-sand);
+  border-radius: 20px;
+  padding: 26px 20px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.nl-close::before {
+  content: '';
+  width: 34px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--nl-salmon);
+}
+
+.nl-close-line {
+  margin: 0;
+  font-family: var(--nl-ar);
+  font-weight: 700;
+  font-size: clamp(21px, 5.6vw, 29px);
+  line-height: 1.8;
+  text-align: center;
+  color: var(--nl-ink);
+  text-wrap: balance;
+}
+
+@media (max-width: 380px) {
+  .nl-strip { font-size: 8.5px; letter-spacing: 0.12em; }
+}
+
+@media (max-width: 359px) {
+  .nl-row { grid-template-columns: 1fr; gap: 0; }
+}
+
+@media (min-width: 720px) {
+  .nl-page { padding: 34px 34px 52px; }
+  .nl-strip { font-size: 11px; }
+  .nl-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .nl-card:last-child { grid-column: 1 / -1; }
+  .nl-card:last-child .nl-rows { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .nl-card { padding: 18px 20px 20px; }
+}
+
+@media (min-width: 900px) {
+  .nl-page { padding: 44px 40px 60px; gap: 48px; }
+  .nl-title { font-size: 50px; text-align: center; }
+  .nl-sub { text-align: center; }
+  .nl-close { padding: 34px 40px 36px; }
+}
+</style>
+</head>
+<body>
+<main class="nl-page">
+
+  <section class="nl-hero">
+    <div class="nl-strip" dir="ltr">
+      <span>Peripheral nerve injury</span>
+      <span>Seddon / Sunderland</span>
+    </div>
+
+    <h1 class="nl-title">
+      <span class="nl-title-topic">إصابة الأعصاب الطرفية:</span>
+      <span class="nl-title-grade">تصنيف <span class="nl-nb"><bdi>Seddon</bdi> و <bdi>Sunderland</bdi></span></span>
+    </h1>
+
+    <p class="nl-sub">فيديو قصير، 70 ثانية، يشرح الدرجات الخمس واحدة واحدة.</p>
+
+    <figure class="nl-player">
+      <video id="nl-video" class="nl-video" src="nerve-video.mp4" poster="poster.jpg"
+             preload="metadata" playsinline
+             aria-label="فيديو: إصابة الأعصاب الطرفية وتصنيف Seddon وSunderland"></video>
+      <span class="nl-duration" id="nl-duration" aria-hidden="true">70 ثانية</span>
+      <button type="button" class="nl-play" id="nl-play" aria-label="شغّل الفيديو، 70 ثانية">
+        <span class="nl-play-circle" aria-hidden="true"><span class="nl-play-tri"></span></span>
+      </button>
+    </figure>
+
+    <p class="nl-fallback">لو الفيديو ما اشتغلش، <a class="nl-link" href="https://gofile.io/d/LlldaAQL">النسخة البديلة على GoFile</a>.</p>
+  </section>
+
+  <section class="nl-grades">
+    <h2 class="nl-h2">الدرجات الخمس</h2>
+    <p class="nl-note">الدرجة بحسب <bdi>Sunderland</bdi>، والأسماء الثلاثة بحسب <bdi>Seddon</bdi>.</p>
+    <div class="nl-ramp" aria-hidden="true"><span>أخف</span><i></i><span>أشد</span></div>
+
+    <ol class="nl-grid">
+      <li class="nl-card" data-tone="one">
+        <div class="nl-card-head">
+          <span class="nl-grade">الدرجة الأولى</span>
+          <span class="nl-name-latin">Neurapraxia</span>
+        </div>
+        <dl class="nl-rows">
+          <div class="nl-row"><dt>ما تضرر</dt><dd>لا شيء مقطوع. الأغلفة الثلاثة سليمة، والتوصيل توقف مؤقتًا.</dd></div>
+          <div class="nl-row"><dt>الشفا</dt><dd>كامل، خلال أيام إلى أسابيع.</dd></div>
+        </dl>
+      </li>
+
+      <li class="nl-card" data-tone="two">
+        <div class="nl-card-head">
+          <span class="nl-grade">الدرجة الثانية</span>
+          <span class="nl-name-latin">Axonotmesis</span>
+        </div>
+        <dl class="nl-rows">
+          <div class="nl-row"><dt>ما تضرر</dt><dd>المحور العصبي مقطوع، والإندونيوريوم سليم.</dd></div>
+          <div class="nl-row"><dt>الشفا</dt><dd>كامل غالبًا، لكنه أبطأ: شهور.</dd></div>
+        </dl>
+      </li>
+
+      <li class="nl-card" data-tone="three">
+        <div class="nl-card-head">
+          <span class="nl-grade">الدرجة الثالثة</span>
+          <span class="nl-name-latin">Axonotmesis</span>
+        </div>
+        <dl class="nl-rows">
+          <div class="nl-row"><dt>ما تضرر</dt><dd>الإندونيوريوم مقطوع، والبيرينيوريوم سليم.</dd></div>
+          <div class="nl-row"><dt>الشفا</dt><dd>جزئي، وقد يبقى ضعف دائم.</dd></div>
+        </dl>
+      </li>
+
+      <li class="nl-card" data-tone="four">
+        <div class="nl-card-head">
+          <span class="nl-grade">الدرجة الرابعة</span>
+          <span class="nl-name-latin">Axonotmesis</span>
+        </div>
+        <dl class="nl-rows">
+          <div class="nl-row"><dt>ما تضرر</dt><dd>البيرينيوريوم مقطوع، والإيبينيوريوم سليم.</dd></div>
+          <div class="nl-row"><dt>الشفا</dt><dd>محدود، وغالبًا يحتاج جراحة.</dd></div>
+        </dl>
+      </li>
+
+      <li class="nl-card" data-tone="five">
+        <div class="nl-card-head">
+          <span class="nl-grade">الدرجة الخامسة</span>
+          <span class="nl-name-latin">Neurotmesis</span>
+        </div>
+        <dl class="nl-rows">
+          <div class="nl-row"><dt>ما تضرر</dt><dd>العصب مقطوع بالكامل، بما فيه الإيبينيوريوم.</dd></div>
+          <div class="nl-row"><dt>الشفا</dt><dd>لا يشفى بغير جراحة، ويبقى ناقصًا.</dd></div>
+        </dl>
+      </li>
+    </ol>
+  </section>
+
+  <section class="nl-close">
+    <p class="nl-close-line">كل ما الغلاف اللي برّه فضل سليم، كل ما فرصة الشفا أكبر.</p>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  var video = document.getElementById('nl-video');
+  var play = document.getElementById('nl-play');
+  var duration = document.getElementById('nl-duration');
+
+  function hideOverlay() {
+    if (play) play.hidden = true;
+    if (duration) duration.hidden = true;
+    video.controls = true;
+  }
+
+  function start() {
+    hideOverlay();
+    var attempt = video.play();
+    if (attempt && typeof attempt.catch === 'function') {
+      attempt.catch(function () {
+        var again = function () {
+          var retry = video.play();
+          if (retry && typeof retry.catch === 'function') retry.catch(function () {});
+        };
+        if (video.readyState >= 3) again();
+        else video.addEventListener('canplay', again, { once: true });
+      });
+    }
+  }
+
+  if (play) play.addEventListener('click', start);
+  video.addEventListener('play', hideOverlay);
+})();
+</script>
+</body>
+</html>
