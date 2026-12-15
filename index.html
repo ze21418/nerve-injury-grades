@@ -296,6 +296,39 @@ body {
   .nl-sub { text-align: center; }
   .nl-close { padding: 34px 40px 36px; }
 }
+
+.nl-handout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 18px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border: 1px solid rgba(42, 33, 25, 0.1);
+  border-inline-start: 4px solid var(--nl-yellow);
+  border-radius: 14px;
+  background: var(--nl-card);
+  color: var(--nl-ink);
+  text-decoration: none;
+  box-shadow: 0 8px 20px -18px rgba(74, 44, 20, 0.7);
+}
+
+.nl-handout-copy { display: flex; flex-direction: column; gap: 3px; }
+.nl-handout-title { font-family: var(--nl-ar); font-weight: 700; font-size: 16px; line-height: 1.5; }
+.nl-handout-meta { font-family: var(--nl-latin); font-size: 11px; line-height: 1.5; color: var(--nl-ink-2); }
+.nl-handout-button {
+  flex: none;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--nl-sand);
+  color: var(--nl-ink);
+  font-family: var(--nl-ar);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.nl-handout:hover .nl-handout-button { background: #e8d1aa; }
+.nl-handout:focus-visible { outline: 3px solid var(--nl-red); outline-offset: 3px; }
 </style>
 </head>
 <body>
@@ -323,6 +356,14 @@ body {
         <span class="nl-play-circle" aria-hidden="true"><span class="nl-play-tri"></span></span>
       </button>
     </figure>
+    <a class="nl-handout" href="HANDOUT_PDF_URL_PENDING" download aria-label="تحميل الملزمة التعليمية بصيغة PDF">
+      <span class="nl-handout-copy">
+        <span class="nl-handout-title">الملزمة التعليمية</span>
+        <span class="nl-handout-meta" dir="ltr">Neural injury classification and demyelination · PDF</span>
+      </span>
+      <span class="nl-handout-button">تحميل PDF</span>
+    </a>
+
 
   </section>
 
